@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clientprobeaudit"
+version = "1.0.0"
+description = "List the wireless clients in range and what their probe requests reveal: remembered networks, open networks a karma access point would answer, hidden corporate SSIDs, trackable real MAC addresses, and clients connected to open or WEP networks. Listens only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "wireless", "802.11", "wpa2", "wpa3", "monitor-mode", "pcap", "probe-request", "karma", "evil-twin", "mac-randomization"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/ClientProbeAudit"
+Issues = "https://github.com/BegdeBekir/ClientProbeAudit/issues"
+
+[project.scripts]
+clientprobeaudit = "clientprobeaudit.cli:main"
+
+[tool.setuptools]
+packages = ["clientprobeaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
