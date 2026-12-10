@@ -4,6 +4,10 @@
 
 **List the wireless clients in range and what their probe requests reveal: remembered networks, open networks a karma access point would answer, hidden corporate SSIDs, trackable real MAC addresses, and clients connected to open or WEP networks. Listens only.**
 
+![ClientProbeAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 The client side of Wi-Fi is often the weak one. Laptops and phones look for remembered networks by name; any of
 those names that was an open network becomes a trap, because an attacker's access point with that name is joined
 automatically, without the user noticing. ClientProbeAudit reports per client:
